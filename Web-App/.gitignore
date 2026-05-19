@@ -1,0 +1,29 @@
+# ─── Secrets — NEVER commit these ──────────────────────────────────────────
+.env
+server/.env
+
+# ─── Dependencies ───────────────────────────────────────────────────────────
+node_modules/
+server/node_modules/
+
+# ─── Build output ───────────────────────────────────────────────────────────
+dist/
+build/
+
+# ─── Old SQLite database (replaced by Supabase) ─────────────────────────────
+server/phoolaura.db
+server/phoolaura.db-shm
+server/phoolaura.db-wal
+
+# ─── Local image uploads (replaced by Supabase Storage) ─────────────────────
+server/uploads/
+
+# ─── OS / Editor junk ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# ─── Vite cache ──────────────────────────────────────────────────────────────
+.vite/
